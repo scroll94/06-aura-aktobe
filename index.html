@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F3EEE6">
+<title>AURA — лечебный массаж, хиджама и пиявки в Актобе · демо-макет ESPADA</title>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3EEE6;--paper:#FBF8F3;--ink:#1D2A22;--mute:#66706A;--green:#2F5D45;--green2:#244a37;--sage:#DCE4D6;--sand:#E8DCC8;--gold:#B8935A;--line:#E2D9CB;--r:22px;--wa:#25D366}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit}button{font-family:inherit}
+.demo{background:var(--ink);color:#d9e0da;font-size:13px;text-align:center;padding:8px 14px}.demo a{color:#fff;font-weight:700}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.cg{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;letter-spacing:-.01em}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:800}
+header{position:sticky;top:0;z-index:40;background:rgba(243,238,230,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:64px;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo i{width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#e9d7b4,var(--gold) 70%);box-shadow:0 0 0 5px rgba(184,147,90,.15)}
+.logo b{font:600 26px "Cormorant Garamond",serif;letter-spacing:.24em}
+.links{display:flex;gap:24px;font-size:14px;font-weight:600}.links a{text-decoration:none;color:var(--mute)}.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font:700 15px Manrope;border-radius:999px;padding:16px 26px;text-decoration:none;transition:transform .2s,background .2s;-webkit-tap-highlight-color:transparent}
+.btn:active{transform:scale(.97)}
+.btn-g{background:var(--green);color:#fff}.btn-g:hover{background:var(--green2)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-line{border:1.5px solid var(--ink);background:transparent;color:var(--ink)}
+.btn-sm{padding:10px 18px;font-size:14px}
+.call{width:42px;height:42px;border-radius:50%;border:1.5px solid var(--line);display:none;place-items:center;text-decoration:none;color:var(--green);background:var(--paper)}
+
+/* HERO */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding-top:48px;padding-bottom:70px}
+h1{font-size:clamp(44px,6vw,84px);line-height:.98;margin:16px 0 18px}h1 em{color:var(--green);font-style:italic}
+.lead{font-size:18px;color:var(--mute);max-width:520px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 26px}
+.trust{display:flex;gap:28px;flex-wrap:wrap;font-size:13px;color:var(--mute);line-height:1.3}.trust b{display:block;font:600 34px "Cormorant Garamond";color:var(--ink);line-height:1.1}
+.trust .st{color:var(--gold);font-size:13px;letter-spacing:1px}
+.hv{position:relative}
+.hv .main{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:260px 260px var(--r) var(--r)}
+.chip{position:absolute;background:var(--paper);border-radius:18px;padding:12px 16px;box-shadow:0 18px 40px -18px rgba(29,42,34,.45);font-size:13px;line-height:1.3;display:flex;gap:10px;align-items:center}
+.chip b{display:block;font-size:14px}.chip .ic{width:38px;height:38px;border-radius:50%;background:var(--sage);display:grid;place-items:center;font-size:18px;flex:none}
+.c1{left:-26px;bottom:70px}.c2{right:-14px;top:60px}
+.hv .mini{position:absolute;right:-10px;bottom:-26px;width:42%;aspect-ratio:1;object-fit:cover;border-radius:50%;border:6px solid var(--bg)}
+
+section{padding:84px 0}
+h2{font-size:clamp(36px,4.6vw,58px);line-height:1.02;margin:12px 0 14px}h2 em{color:var(--green);font-style:italic}
+.sub{color:var(--mute);max-width:580px;font-size:16px}
+
+/* PAIN */
+.pain{background:var(--ink);color:#e9eee9;border-radius:36px;padding:48px;display:grid;grid-template-columns:.9fr 1.1fr;gap:40px}
+.pain h2{color:#fff}.pain .sub{color:#aab6ad}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.pills button{border:1.5px solid #3d4c43;background:transparent;color:#e9eee9;border-radius:999px;padding:12px 18px;font:600 15px Manrope;cursor:pointer;transition:.2s}
+.pills button.on{background:var(--sand);color:var(--ink);border-color:var(--sand)}
+.rec{background:#26362c;border-radius:26px;padding:28px;display:flex;flex-direction:column;gap:14px;min-height:100%}
+.rec .tag{align-self:flex-start;background:var(--gold);color:#fff;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;border-radius:99px;padding:6px 12px}
+.rec h3{font:600 34px/1.05 "Cormorant Garamond";color:#fff}
+.rec p{color:#b9c4bc}
+.rec ul{list-style:none;display:grid;gap:8px}.rec li{display:flex;gap:10px;color:#dfe6e0}.rec li::before{content:"✓";color:var(--gold);font-weight:800}
+.rec .pr{display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid #3d4c43;padding-top:16px;margin-top:auto}
+.rec .pr b{font:600 34px "Cormorant Garamond";color:#fff}.rec .pr small{color:#9aa69d;font-size:13px}
+
+/* SERVICES */
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:26px -20px 18px;padding:0 20px}.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;border:1.5px solid var(--line);background:var(--paper);border-radius:999px;padding:11px 18px;font:700 14px Manrope;cursor:pointer;color:var(--mute)}
+.tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.svc{display:grid;grid-template-columns:1fr 1.2fr;gap:24px;align-items:start}.svc>*{min-width:0}
+.svc .pic{position:relative;border-radius:var(--r);overflow:hidden}
+.svc .pic img{width:100%;aspect-ratio:4/4.3;object-fit:cover;transition:opacity .35s}
+.svc .pic p{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(251,248,243,.94);border-radius:16px;padding:14px 16px;font-size:14px;color:var(--mute)}
+.svc .pic p b{color:var(--ink);display:block;font-size:15px}
+.list{display:grid;gap:10px}
+.it{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 16px 16px 20px;display:flex;align-items:center;gap:14px}
+.it .t{flex:1;min-width:0}.it b{display:block;font-weight:700;font-size:16px;line-height:1.3}
+.it small{color:var(--mute);font-size:13px}
+.it .v{font:600 23px "Cormorant Garamond";white-space:nowrap}
+.add{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--green);color:#fff;font-size:22px;cursor:pointer;display:grid;place-items:center;transition:.2s}
+.add.on{background:var(--gold)}
+.hit{background:var(--sand);color:var(--ink);font-size:11px;font-weight:800;border-radius:99px;padding:2px 8px;margin-left:6px;vertical-align:middle;letter-spacing:.04em}
+
+/* OFFER */
+.offer{display:grid;grid-template-columns:1.2fr 1fr;border-radius:32px;overflow:hidden;background:var(--sage)}
+.offer>div{padding:44px}.offer img{width:100%;height:100%;object-fit:cover;min-height:280px}
+.offer h2{margin-top:10px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.stp{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.stp .n{font:600 52px/1 "Cormorant Garamond";color:var(--gold)}
+.stp b{display:block;font-size:18px;margin:10px 0 6px}.stp p{color:var(--mute);font-size:15px}
+
+/* TEAM */
+.team{display:grid;grid-template-columns:1.3fr repeat(3,1fr);gap:14px;margin-top:28px}
+.doc{grid-row:span 2;background:var(--ink);color:#fff;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.doc img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.doc div{padding:24px}.doc b{font:600 30px/1.1 "Cormorant Garamond";display:block}.doc small{color:#aab6ad}.doc p{margin-top:10px;color:#cbd4cd;font-size:15px}
+.mm{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px;text-align:center}
+.av{width:78px;height:78px;border-radius:50%;margin:0 auto 12px;background:linear-gradient(140deg,var(--sand),var(--gold));display:grid;place-items:center;font:600 34px "Cormorant Garamond";color:#fff}
+.mm b{display:block;font:600 24px "Cormorant Garamond"}.mm small{color:var(--mute);font-size:13px}
+
+/* REVIEWS */
+.revs{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:28px -20px 0;padding:4px 20px 8px}.revs::-webkit-scrollbar{display:none}
+.rv-c{flex:0 0 min(380px,84%);scroll-snap-align:start;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;gap:12px}
+.rv-c .st{color:var(--gold);letter-spacing:2px}
+.rv-c q{font:500 22px/1.3 "Cormorant Garamond";quotes:"«" "»"}
+.rv-c .who{margin-top:auto;display:flex;gap:10px;align-items:center;font-size:14px}.rv-c .who i{width:36px;height:36px;border-radius:50%;background:var(--sage);display:grid;place-items:center;font-style:normal;font-weight:800}
+.rv-c .who small{display:block;color:var(--mute);font-size:12px}
+.rating{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:22px}
+.rating .big{font:600 60px/1 "Cormorant Garamond"}
+
+/* SCHOOL */
+.school{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--paper);border:1px solid var(--line);border-radius:32px;overflow:hidden}
+.school img{width:100%;height:100%;object-fit:cover;min-height:300px}.school>div{padding:44px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}
+.facts div{background:var(--bg);border-radius:16px;padding:14px}.facts b{display:block;font:600 26px "Cormorant Garamond"}.facts small{color:var(--mute)}
+
+/* FAQ */
+.faq{max-width:820px;margin-top:24px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;font-weight:700;font-size:17px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:14px;font-size:28px;font-weight:400;color:var(--green);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 20px;color:var(--mute)}
+
+/* BOOK */
+.book{background:var(--green);color:#eaf1ec;border-radius:36px;padding:46px;display:grid;grid-template-columns:.9fr 1.1fr;gap:40px}
+.book h2{color:#fff}.book h2 em{color:var(--sand)}.book .sub{color:#c3d3c8}
+.f{display:grid;gap:10px;align-content:start}
+.f label{font-size:13px;color:#c3d3c8;font-weight:700;margin-top:6px}
+.sel{display:flex;flex-wrap:wrap;gap:8px;min-height:44px}
+.sel span{background:rgba(255,255,255,.12);border-radius:99px;padding:9px 12px 9px 16px;font-size:14px;font-weight:600;display:flex;gap:8px;align-items:center}
+.sel span button{border:0;background:none;color:#fff;font-size:18px;line-height:1;cursor:pointer;opacity:.7}
+.sel .empty{color:#c3d3c8;font-size:14px;background:none;padding:10px 0}
+.days{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.days::-webkit-scrollbar{display:none}
+.days button,.tm button{flex:none;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);color:#fff;border-radius:14px;padding:10px 14px;font:700 14px Manrope;cursor:pointer;line-height:1.2;text-align:center}
+.days button small{display:block;font-weight:500;font-size:11px;opacity:.75}
+.days button.on,.tm button.on{background:var(--sand);color:var(--ink);border-color:var(--sand)}
+.tm{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.f input{width:100%;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#fff;border-radius:14px;padding:15px 16px;font:600 16px Manrope}
+.f input::placeholder{color:#a9bdb0}
+.tot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(255,255,255,.18);padding-top:14px;margin-top:6px}
+.tot b{font:600 30px "Cormorant Garamond";color:#fff}
+.note{font-size:12.5px;color:#b5c8bb;text-align:center}
+
+/* VISIT */
+.visit{display:grid;grid-template-columns:1fr 1.3fr;gap:20px}
+.visit .info{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:32px;display:flex;flex-direction:column;gap:12px}
+.visit .row{display:flex;gap:12px;align-items:flex-start;font-size:15px}.visit .row i{font-style:normal;width:36px;height:36px;border-radius:50%;background:var(--sage);display:grid;place-items:center;flex:none}
+.visit .row small{display:block;color:var(--mute)}
+.visit iframe{width:100%;min-height:360px;height:100%;border:0;border-radius:var(--r);filter:saturate(.6)}
+footer{padding:34px 0 40px;text-align:center;font-size:13px;color:var(--mute)}
+
+/* mobile dock */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,248,243,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .35s}
+.dock.show{transform:none}
+.dock .btn{padding:14px 16px;flex:1}.dock .ph{flex:0 0 54px;padding:0;color:var(--green)!important;background:var(--paper);border:1.5px solid var(--line);color:var(--ink)}
+.dock .cnt{background:#fff;color:var(--green);border-radius:99px;min-width:22px;height:22px;font-size:12px;display:none;place-items:center;padding:0 6px}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;background:var(--wa);color:#fff;border-radius:999px;padding:14px 20px;font-weight:700;text-decoration:none;box-shadow:0 10px 30px -10px rgba(0,0,0,.4)}
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);opacity:0;background:var(--ink);color:#fff;border-radius:99px;padding:11px 18px;font-size:14px;font-weight:600;z-index:60;transition:.3s;pointer-events:none;white-space:nowrap}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+.hin{animation:hin .8s cubic-bezier(.2,.8,.2,1) both}.hv.hin{animation-delay:.1s}@keyframes hin{from{opacity:0;transform:translateY(16px)}}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.js .rv.in{opacity:1;transform:none}
+
+@media(max-width:960px){
+ .links{display:none}.hero,.svc,.book,.visit,.pain,.offer,.school{grid-template-columns:1fr}
+ .team{grid-template-columns:1fr 1fr}.doc{grid-row:auto;grid-column:span 2}.doc img{aspect-ratio:16/9}
+ .steps{grid-template-columns:1fr}section{padding:60px 0}
+}
+@media(max-width:640px){
+ body{padding-bottom:78px}.dock{display:flex}.fab{display:none}.call{display:grid}.nav .btn{display:none}
+ .hero{padding-top:20px;padding-bottom:40px;gap:30px}.hv{order:-1}
+ .hv .main{aspect-ratio:4/3;border-radius:var(--r)}.hv .mini{display:none}.c2{display:none}.c1{left:12px;bottom:12px}
+ h1{font-size:40px;margin:10px 0 12px}.lead{font-size:16px}.cta{flex-direction:column}.cta .btn{width:100%}
+ .trust{gap:18px}.trust b{font-size:28px}
+ .pain,.book{padding:28px 20px;border-radius:28px;margin:0 -8px}.rec{padding:22px}.rec h3{font-size:30px}
+ .pills button{padding:10px 14px;font-size:14px}
+ .svc .pic img{aspect-ratio:16/10}.svc .pic p{position:static;border-radius:0 0 16px 16px;background:var(--paper)}
+ .it{padding:14px 12px 14px 16px;flex-wrap:wrap}.it .t{flex-basis:calc(100% - 60px)}.it .v{order:3;flex:1;font-size:21px}
+ .offer>div,.school>div{padding:28px 22px}.facts b{font-size:22px}
+ .team{grid-template-columns:1fr 1fr}.mm{padding:18px 10px}.av{width:64px;height:64px;font-size:28px}
+ .tm{grid-template-columns:repeat(3,1fr)}.visit .info{padding:24px}.visit iframe{min-height:280px}
+}
+</style>
+</head>
+<body>
+<div class="demo">Демо-макет сайта от веб-студии ESPADA для центра AURA. Цены условные — <a href="https://scroll94.github.io/ESPADA.WEB/" target="_blank">ESPADA</a></div>
+<header><div class="wrap nav">
+  <a class="logo" href="#"><i></i><b>AURA</b></a>
+  <nav class="links"><a href="#help">Что беспокоит</a><a href="#prices">Цены</a><a href="#team">Специалисты</a><a href="#reviews">Отзывы</a><a href="#visit">Контакты</a></nav>
+  <div style="display:flex;gap:10px;align-items:center"><a class="call" href="tel:+77760289888" aria-label="Позвонить"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a><a class="btn btn-g btn-sm" href="#book">Записаться</a></div>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <div class="hin">
+    <div class="eyebrow">Массажный центр · Актобе</div>
+    <h1 class="cg">Спина и шея <em>без боли</em> — за один курс</h1>
+    <p class="lead">Лечебный массаж, хиджама, пиявки и сауна Багуа. Перед курсом вас осмотрит врач-остеопат и подберёт процедуры под вашу проблему.</p>
+    <div class="cta"><a class="btn btn-wa" id="heroWa" target="_blank">💬 Записаться в WhatsApp</a><a class="btn btn-line" href="#help">Подобрать процедуру</a></div>
+    <div class="trust">
+      <div><b>5.0</b><span class="st">★★★★★</span><br>в 2ГИС</div>
+      <div><b>500+</b>отзывов и<br>благодарностей</div>
+      <div><b>13 тыс.</b>подписчиков<br>в Instagram</div>
+    </div>
+  </div>
+  <div class="hv hin">
+    <img class="main" src="https://images.unsplash.com/photo-1519824145371-296894a0daa9?w=1100&q=80&auto=format&fit=crop" alt="Лечебный массаж спины" fetchpriority="high">
+    <img class="mini" src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=500&q=75&auto=format&fit=crop" alt="Массаж горячими камнями" loading="lazy">
+    <div class="chip c1"><span class="ic">🌿</span><div><b>Осмотр остеопата</b>перед началом курса</div></div>
+    <div class="chip c2"><span class="ic">📍</span><div><b>11 мкр, Крылова 37а</b>в медцентре «Элеос»</div></div>
+  </div>
+</div>
+
+<section id="help" style="padding-top:0"><div class="wrap">
+  <div class="pain rv">
+    <div>
+      <div class="eyebrow">Подбор за 10 секунд</div>
+      <h2 class="cg">Что вас беспокоит?</h2>
+      <p class="sub">Выберите — покажем, с чем к нам обычно приходят с такой же проблемой и что помогает.</p>
+      <div class="pills" id="pills"></div>
+    </div>
+    <div class="rec" id="rec"></div>
+  </div>
+</div></section>
+
+<section id="prices" style="padding-top:0"><div class="wrap">
+  <div class="rv"><div class="eyebrow">Услуги и цены</div><h2 class="cg">Процедуры <em>центра AURA</em></h2><p class="sub">Нажмите «+», чтобы добавить процедуру в запись. Можно выбрать несколько.</p></div>
+  <div class="tabs" id="tabs"></div>
+  <div class="svc">
+    <div class="pic rv"><img id="catImg" alt=""><p id="catTxt"></p></div>
+    <div class="list" id="list"></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="offer rv">
+    <div>
+      <div class="eyebrow">Курсом — выгоднее</div>
+      <h2 class="cg">10 сеансов массажа — <em>11-й в подарок</em></h2>
+      <p class="sub" style="color:#4f5b53">Боль в спине редко уходит за один раз. Наши пациенты проходят курс 7–10 дней — и пишут, что «боли прошли, дышать стало легче».</p>
+      <a class="btn btn-g" style="margin-top:22px" id="offerBtn">Записаться на курс</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1769184614133-e0cad8d2a1be?w=900&q=75&auto=format&fit=crop" alt="" loading="lazy">
+  </div>
+  <div class="steps">
+    <div class="stp rv"><div class="n">01</div><b>Осмотр врача</b><p>Остеопат смотрит спину и шею, находит причину боли и составляет план.</p></div>
+    <div class="stp rv"><div class="n">02</div><b>Курс 7–10 дней</b><p>Лечебный массаж, при необходимости — хиджама, пиявки или сауна Багуа.</p></div>
+    <div class="stp rv"><div class="n">03</div><b>Лёгкость в теле</b><p>Уходит боль и хруст в шее, легче ходить и дышать. Даём рекомендации на дом.</p></div>
+  </div>
+</div></section>
+
+<section id="team" style="padding-top:0"><div class="wrap">
+  <div class="rv"><div class="eyebrow">Команда</div><h2 class="cg">Руки, которые <em>благодарят</em> в отзывах</h2><p class="sub">Этих специалистов пациенты называют по имени в отзывах 2ГИС. Фото команды добавим ваши.</p></div>
+  <div class="team">
+    <div class="doc rv"><img src="https://images.unsplash.com/photo-1768507423533-b87b62769758?w=900&q=75&auto=format&fit=crop" alt="Осмотр остеопата" loading="lazy"><div><small>Врач-остеопат</small><b>Айнур Умирзаковна</b><p>Проводит первичный осмотр и назначает курс лечения: массаж, сауна Багуа, рекомендации по питанию суставов.</p></div></div>
+    <div class="mm rv"><div class="av">Ш</div><b>Шолпан</b><small>лечебный массаж спины</small></div>
+    <div class="mm rv"><div class="av">З</div><b>Зейне</b><small>массаж спины и плеч</small></div>
+    <div class="mm rv"><div class="av">А</div><b>Айгуль</b><small>массажист</small></div>
+    <div class="mm rv"><div class="av">Г</div><b>Гузель</b><small>массажист</small></div>
+    <div class="mm rv"><div class="av">Л</div><b>Людмила</b><small>массажист</small></div>
+    <div class="mm rv" style="display:grid;place-items:center;background:var(--sage)"><a class="btn btn-g btn-sm" href="#book">Записаться</a></div>
+  </div>
+</div></section>
+
+<section id="reviews" style="padding-top:0"><div class="wrap">
+  <div class="rv"><div class="eyebrow">Отзывы из 2ГИС</div><h2 class="cg">Пришли с болью — <em>ушли с улыбкой</em></h2></div>
+  <div class="rating rv"><span class="big">5.0</span><div><span style="color:var(--gold);letter-spacing:2px">★★★★★</span><br><small style="color:var(--mute)">все оценки в 2ГИС — пятёрки</small></div><a class="btn btn-line btn-sm" target="_blank" href="https://2gis.kz/aktobe/firm/70000001115839004/tab/reviews">Читать в 2ГИС ↗</a></div>
+  <div class="revs">
+    <div class="rv-c"><div class="st">★★★★★</div><q>Пришла с болями в спине, боли прошли, дышать легче стало.</q><div class="who"><i>Ш</i><div>Шынар<small>курс 7 дней у мастера Шолпан</small></div></div></div>
+    <div class="rv-c"><div class="st">★★★★★</div><q>Полностью перестала болеть голова и хрустеть шея.</q><div class="who"><i>A</i><div>Пациентка<small>массаж + сауна Багуа, 10 дней</small></div></div></div>
+    <div class="rv-c"><div class="st">★★★★★</div><q>После массажа отлично себя почувствовала, легче стала походка!</q><div class="who"><i>Г</i><div>Гульмира<small>7 посещений</small></div></div></div>
+    <div class="rv-c"><div class="st">★★★★★</div><q>Болела рука — всё прошло. Отзывчивые сотрудники, профессионалы.</q><div class="who"><i>К</i><div>Куралай<small>курс массажа</small></div></div></div>
+    <div class="rv-c"><div class="st">★★★★★</div><q>Арқам ауырып келіп едім, қазір жағдайым жеңілдеп қалды. Рахмет шексіз!</q><div class="who"><i>Г</i><div>Гүлзейнеп<small>массаж у Зейне</small></div></div></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="school rv">
+    <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=900&q=75&auto=format&fit=crop" alt="Обучение массажу" loading="lazy">
+    <div>
+      <div class="eyebrow">Массаж бойынша оқу</div>
+      <h2 class="cg">Научитесь массажу — <em>и зарабатывайте</em></h2>
+      <p class="sub">Курсы от практикующих мастеров центра: анатомия, техники лечебного и классического массажа, практика на живых клиентах.</p>
+      <div class="facts"><div><b>с нуля</b><small>без мед. образования</small></div><div><b>практика</b><small>в действующем центре</small></div><div><b>сертификат</b><small>по окончании</small></div><div><b>мини-группы</b><small>внимание каждому</small></div></div>
+      <a class="btn btn-g" id="schoolBtn" target="_blank">Узнать о курсе</a>
+    </div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="rv"><div class="eyebrow">Вопросы</div><h2 class="cg">Отвечаем <em>заранее</em></h2></div>
+  <div class="faq rv">
+    <details><summary>Хиджама — это больно?</summary><p>Ощущения терпимые: делаются небольшие насечки на коже, после чего ставятся банки. Процедура проходит в стерильных условиях, одноразовыми инструментами.</p></details>
+    <details><summary>Кому нельзя массаж, хиджаму и пиявки?</summary><p>Есть противопоказания: острые воспаления, высокая температура, проблемы со свёртываемостью крови, онкология, некоторые заболевания кожи. Поэтому перед курсом проводим осмотр.</p></details>
+    <details><summary>Сколько нужно сеансов?</summary><p>Обычно курс — 7–10 сеансов подряд. Точное количество скажет врач после осмотра.</p></details>
+    <details><summary>Что такое сауна Багуа?</summary><p>Прогревающая процедура, которую назначают вместе с массажем: мышцы расслабляются, и массаж действует глубже.</p></details>
+    <details><summary>Можно беременным и детям?</summary><p>Да, есть массаж для беременных и детский массаж — с мягкими техниками и по показаниям.</p></details>
+    <details><summary>Как вас найти?</summary><p>11 микрорайон, ул. Крылова 37а — вход через медцентр «Элеос». Скажите на ресепшн, что вы в AURA.</p></details>
+  </div>
+</div></section>
+
+<section id="book" style="padding-top:0"><div class="wrap">
+  <div class="book rv">
+    <div>
+      <div class="eyebrow" style="color:var(--sand)">Онлайн-запись</div>
+      <h2 class="cg">Запишитесь <em>за минуту</em></h2>
+      <p class="sub">Выберите процедуры, день и время — откроется WhatsApp с готовым сообщением. Администратор подтвердит запись.</p>
+    </div>
+    <div class="f">
+      <label>Процедуры</label><div class="sel" id="sel"></div>
+      <label>День</label><div class="days" id="days"></div>
+      <label>Время</label><div class="tm" id="tm"></div>
+      <label for="nm">Как к вам обращаться</label><input id="nm" placeholder="Ваше имя" autocomplete="given-name">
+      <div class="tot"><span>Итого</span><b id="sum">—</b></div>
+      <a class="btn btn-wa" id="go" target="_blank" style="margin-top:4px">💬 Отправить в WhatsApp</a>
+      <div class="note">Оплата после визита · перенос бесплатно</div>
+    </div>
+  </div>
+</div></section>
+
+<section id="visit" style="padding-top:0"><div class="wrap visit">
+  <div class="info rv">
+    <div class="eyebrow">Контакты</div><h2 class="cg" style="margin-bottom:4px">Как нас найти</h2>
+    <div class="row"><i>📍</i><div>11 мкр, ул. Крылова 37а<small>вход через медцентр «Элеос»</small></div></div>
+    <div class="row"><i>📞</i><div><a href="tel:+77760289888" style="text-decoration:none;font-weight:700">+7 776 028 98 88</a><small>звонки и WhatsApp</small></div></div>
+    <div class="row"><i>🕘</i><div>Ежедневно, по записи<small>время уточняйте в WhatsApp</small></div></div>
+    <div class="row"><i>📷</i><div><a href="https://www.instagram.com/centr__aura/" target="_blank">@centr__aura</a><small>советы о здоровье спины</small></div></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px"><a class="btn btn-g" href="#book">Записаться</a><a class="btn btn-line" target="_blank" href="https://2gis.kz/aktobe/directions/points/%7C57.20145%2C50.281067">Маршрут в 2ГИС</a></div>
+  </div>
+  <iframe class="rv" loading="lazy" title="Карта" src="https://www.google.com/maps?q=50.281067,57.20145&z=16&output=embed"></iframe>
+</div></section>
+</main>
+
+<footer>© AURA — денсаулық пен сұлулық мекені · Актобе<br>Демо-макет: веб-студия <a href="https://scroll94.github.io/ESPADA.WEB/" target="_blank">ESPADA</a> · фото Unsplash · цены условные</footer>
+
+<a class="fab" id="fab" target="_blank">💬 WhatsApp</a>
+<div class="dock" id="dock"><a class="btn btn-wa" href="#book">Записаться <span class="cnt" id="cnt"></span></a><a class="btn ph" href="tel:+77760289888" aria-label="Позвонить"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a></div>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var WA='77760289888';
+function wa(t){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(t)}
+function money(n){return n.toLocaleString('ru-RU')+' ₸'}
+var IMG=function(id,w){return 'https://images.unsplash.com/photo-'+id+'?w='+(w||900)+'&q=75&auto=format&fit=crop'};
+
+var CATS={
+ 'Массаж':{img:'1519823551278-64ac92734fb1',txt:['Лечебный и оздоровительный','Курс 7–10 сеансов, мастер подбирает технику под проблему.'],s:[
+  ['m1','Лечебный массаж спины','40 мин · шея, плечи, поясница',5000,1],
+  ['m2','Массаж шейно-воротниковой зоны','20 мин · головные боли, хруст в шее',3000],
+  ['m3','Общий оздоровительный массаж','60 мин · всё тело',8000],
+  ['m4','Лимфодренажный массаж','60 мин · отёки, тяжесть в ногах',8000],
+  ['m5','Антицеллюлитный массаж','45 мин · с бамбуковыми палочками',7000],
+  ['m6','Массаж для беременных','45 мин · мягкие техники',6000],
+  ['m7','Детский массаж','30 мин · по показаниям',4000],
+  ['m8','Спортивный массаж','60 мин · восстановление мышц',8000],
+  ['m9','Массаж лица','30 мин · лифтинг, отёки',5000]]},
+ 'Хиджама':{img:'1598555748505-ccca0d9b9f7b',txt:['Хиджама — кровопускание банками','Стерильно, одноразовые инструменты. Проводится по показаниям.'],s:[
+  ['h1','Хиджама спины','5–7 банок',8000,1],
+  ['h2','Хиджама полная','до 15 банок',12000],
+  ['h3','Вакуумный баночный массаж','30 мин · без насечек',5000]]},
+ 'Пиявки':{img:'1775133262667-316bd4d9e5b5',txt:['Гирудотерапия','Снимает мышечное напряжение и улучшает кровообращение. Помогает при остеохондрозе.'],s:[
+  ['p1','Гирудотерапия, 1 пиявка','с постановкой',1500,1],
+  ['p2','Сеанс 5 пиявок','при остеохондрозе, варикозе',6500],
+  ['p3','Консультация гирудотерапевта','подбор точек и курса',0]]},
+ 'Сауна Багуа':{img:'1660735698223-23a4edefa264',txt:['Сауна Багуа','Прогрев перед массажем — мышцы расслабляются, эффект глубже.'],s:[
+  ['b1','Сауна Багуа','30 мин',3000,1],
+  ['b2','Массаж спины + Багуа','70 мин · самое популярное сочетание',7000,1]]},
+ 'Осмотр':{img:'1768507423533-b87b62769758',txt:['Врач-остеопат','Находит причину боли и составляет курс.'],s:[
+  ['o1','Осмотр врача-остеопата','30 мин · план лечения',5000,1],
+  ['o2','Остеопатический сеанс','60 мин',12000]]}
+};
+var ALL={};Object.keys(CATS).forEach(function(k){CATS[k].s.forEach(function(s){ALL[s[0]]=s})});
+
+var PAINS={
+ 'Спина и поясница':{t:'Курс лечебного массажа спины',d:'Самый частый запрос. По отзывам, после курса у мастера Шолпан боль в спине уходит.',l:['Осмотр остеопата','Лечебный массаж спины, 7–10 сеансов','Сауна Багуа для глубокого прогрева'],ids:['o1','m1','b1'],p:'курс от 40 000 ₸'},
+ 'Шея и голова':{t:'Шейно-воротниковая зона + Багуа',d:'При головных болях и хрусте в шее. Пациентка после 10 дней: голова перестала болеть.',l:['Массаж шейно-воротниковой зоны','Сауна Багуа','Рекомендации остеопата'],ids:['o1','m2','b1'],p:'курс от 25 000 ₸'},
+ 'Остеохондроз':{t:'Массаж + пиявки',d:'Гирудотерапия снимает мышечный спазм, массаж закрепляет результат.',l:['Осмотр остеопата','Лечебный массаж спины','Гирудотерапия по точкам'],ids:['o1','m1','p2'],p:'курс от 55 000 ₸'},
+ 'Отёки и вес':{t:'Лимфодренаж и антицеллюлитный',d:'Уходит тяжесть в ногах, тело становится легче, кожа — ровнее.',l:['Лимфодренажный массаж','Антицеллюлитный с бамбуком','Сауна Багуа'],ids:['m4','m5'],p:'курс от 60 000 ₸'},
+ 'Стресс и сон':{t:'Расслабляющий массаж + хиджама',d:'Чтобы снять напряжение после рабочей недели и нормально выспаться.',l:['Общий оздоровительный массаж','Вакуумный баночный массаж','Тёплая атмосфера и тишина'],ids:['m3','h3'],p:'от 8 000 ₸'},
+ 'Беременность':{t:'Массаж для беременных',d:'Мягкие техники для спины и ног, которые устают больше всего.',l:['Только безопасные зоны','Удобное положение на боку','По согласованию с вашим врачом'],ids:['m6'],p:'от 6 000 ₸'},
+ 'Ребёнку':{t:'Детский массаж',d:'Для осанки, тонуса и общего развития — по показаниям педиатра.',l:['Мягко и с игрой','Мама рядом','Курс 10 сеансов'],ids:['m7'],p:'от 4 000 ₸'}
+};
+
+var cart=[],cat='Массаж',pain='Спина и поясница',day=0,tIdx=-1;
+var TIMES=['10:00','11:00','12:00','14:00','15:00','16:00','17:00','18:00','19:00'];
+
+function toast(t){var e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(function(){e.classList.remove('on')},1800)}
+function inCart(id){return cart.indexOf(id)>-1}
+function toggle(id,force){var i=cart.indexOf(id);
+ if(i>-1&&!force){cart.splice(i,1);toast('Убрано из записи')}else if(i<0){cart.push(id);toast('✓ '+ALL[id][1]+' — в записи')}
+ render()}
+window.auraToggle=toggle;
+
+function drawPills(){$('pills').innerHTML=Object.keys(PAINS).map(function(k){return '<button class="'+(k===pain?'on':'')+'" data-p="'+k+'">'+k+'</button>'}).join('');
+ var r=PAINS[pain];$('rec').innerHTML='<span class="tag">Рекомендуем</span><h3>'+r.t+'</h3><p>'+r.d+'</p><ul>'+r.l.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><div class="pr"><div><small>стоимость</small><br><b>'+r.p+'</b></div><button class="btn btn-wa" id="recGo">Записаться</button></div>';
+ $('recGo').onclick=function(){r.ids.forEach(function(id){if(!inCart(id))cart.push(id)});render();location.hash='';document.getElementById('book').scrollIntoView({behavior:'smooth'});toast('✓ Курс добавлен в запись')}}
+$('pills').onclick=function(e){var b=e.target.closest('button');if(!b)return;pain=b.dataset.p;drawPills()};
+
+function drawTabs(){$('tabs').innerHTML=Object.keys(CATS).map(function(k){return '<button class="'+(k===cat?'on':'')+'" data-c="'+k+'">'+k+'</button>'}).join('')}
+$('tabs').onclick=function(e){var b=e.target.closest('button');if(!b)return;cat=b.dataset.c;drawTabs();drawList()};
+function drawList(){var c=CATS[cat];$('catImg').src=IMG(c.img);$('catImg').alt=c.txt[0];$('catTxt').innerHTML='<b>'+c.txt[0]+'</b>'+c.txt[1];
+ $('list').innerHTML=c.s.map(function(s){return '<div class="it"><div class="t"><b>'+s[1]+(s[4]?'<span class="hit">ХИТ</span>':'')+'</b><small>'+s[2]+'</small></div><span class="v">'+(s[3]?'от '+money(s[3]):'бесплатно')+'</span><button class="add'+(inCart(s[0])?' on':'')+'" data-id="'+s[0]+'" aria-label="Добавить">'+(inCart(s[0])?'✓':'+')+'</button></div>'}).join('')}
+$('list').onclick=function(e){var b=e.target.closest('.add');if(b)toggle(b.dataset.id)};
+
+function drawDays(){var out=[],d=new Date(),wd=['Вс','Пн','Вт','Ср','Чт','Пт','Сб'];
+ for(var i=0;i<10;i++){var x=new Date(d);x.setDate(d.getDate()+i);var lbl=i===0?'Сегодня':i===1?'Завтра':wd[x.getDay()];
+  out.push('<button class="'+(i===day?'on':'')+'" data-d="'+i+'">'+lbl+'<small>'+x.getDate()+' '+x.toLocaleDateString('ru-RU',{month:'short'}).replace('.','')+'</small></button>')}
+ $('days').innerHTML=out.join('')}
+$('days').onclick=function(e){var b=e.target.closest('button');if(!b)return;day=+b.dataset.d;drawDays();upd()};
+function drawTimes(){$('tm').innerHTML=TIMES.map(function(t,i){return '<button class="'+(i===tIdx?'on':'')+'" data-t="'+i+'">'+t+'</button>'}).join('')}
+$('tm').onclick=function(e){var b=e.target.closest('button');if(!b)return;tIdx=+b.dataset.t;drawTimes();upd()};
+
+function drawSel(){$('sel').innerHTML=cart.length?cart.map(function(id){return '<span>'+ALL[id][1]+'<button data-x="'+id+'" aria-label="Убрать">×</button></span>'}).join(''):'<span class="empty">Ничего не выбрано — нажмите «+» у процедуры или просто напишите нам</span>'}
+$('sel').onclick=function(e){var b=e.target.closest('button');if(b)toggle(b.dataset.x)};
+
+function dayText(){var x=new Date();x.setDate(x.getDate()+day);return x.toLocaleDateString('ru-RU',{weekday:'long',day:'numeric',month:'long'})}
+function upd(){var sum=cart.reduce(function(a,id){return a+ALL[id][3]},0);
+ $('sum').textContent=cart.length?(sum?'от '+money(sum):'бесплатно'):'—';
+ var nm=$('nm').value.trim(),lines=['Здравствуйте! Хочу записаться в AURA.'];
+ if(cart.length)lines.push('Процедуры: '+cart.map(function(id){return ALL[id][1]}).join(', ')+'.');
+ lines.push('Когда: '+dayText()+(tIdx>-1?', '+TIMES[tIdx]:'')+'.');if(nm)lines.push('Меня зовут '+nm+'.');
+ $('go').href=wa(lines.join('\n'));
+ var c=$('cnt');c.textContent=cart.length;c.style.display=cart.length?'inline-grid':'none'}
+$('nm').addEventListener('input',upd);
+
+function render(){drawList();drawSel();upd()}
+
+$('heroWa').href=wa('Здравствуйте! Хочу записаться в AURA. Подскажите свободное время.');
+$('fab').href=wa('Здравствуйте! Хочу записаться в AURA.');
+$('schoolBtn').href=wa('Здравствуйте! Интересует обучение массажу в AURA. Расскажите про курс.');
+$('offerBtn').onclick=function(){if(!inCart('m1'))cart.push('m1');render();document.getElementById('book').scrollIntoView({behavior:'smooth'});toast('✓ Курс массажа в записи')};
+
+var dock=$('dock'),bookEl=document.getElementById('book');
+addEventListener('scroll',function(){var y=scrollY,r=bookEl.getBoundingClientRect();dock.classList.toggle('show',y>420&&!(r.top<innerHeight&&r.bottom>0))},{passive:true});
+
+drawPills();drawTabs();drawDays();drawTimes();render();
+})();
+</script>
+<script>/* появление блоков — отдельно, чтобы ошибка в другом скрипте не прятала страницу */
+(function(){var els=document.querySelectorAll('.rv');
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});
+els.forEach(function(e){io.observe(e)});
+setTimeout(function(){els.forEach(function(e){if(e.getBoundingClientRect().top<innerHeight)e.classList.add('in')})},1200)})();
+</script>
+<!--phone-qr-->
+<style>
+.pq{position:fixed;right:20px;bottom:92px;z-index:9999;width:220px;background:#fff;color:#111;border-radius:18px;padding:16px 16px 14px;box-shadow:0 18px 50px rgba(0,0,0,.28);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center}
+.pq-code{width:136px;height:136px;display:block;margin:6px auto 8px}
+.pq b{display:block;font-size:16px;line-height:1.2}
+.pq p{margin:4px 0 0;font-size:12.5px;line-height:1.35;color:#555}
+.pq-x{position:absolute;top:6px;right:8px;border:0;background:none;font-size:20px;line-height:1;color:#999;cursor:pointer;padding:4px}
+.pq-go{margin-top:10px;width:100%;border:0;border-radius:99px;background:#111;color:#fff;font:700 13px/1 system-ui,sans-serif;padding:11px 10px;cursor:pointer}
+.pq.off{display:none}
+.pq-open{display:inline-block;margin-left:10px;padding:3px 12px;border-radius:99px;background:#111;color:#fff!important;text-decoration:none!important;font-weight:700;cursor:pointer}
+.pm{position:fixed;inset:0;z-index:10000;background:rgba(5,6,8,.86);backdrop-filter:blur(10px);display:none;flex-direction:column;padding:14px;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#DFE5EB}
+.pm.open{display:flex}
+.pm-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 4px 14px;flex-wrap:wrap}
+.pm-bar h4{margin:0;font:700 15px/1.2 system-ui,sans-serif;color:#DFE5EB}
+.pm-bar h4 small{display:block;font:400 11px/1.3 system-ui,sans-serif;color:#8A919B;margin-top:4px;letter-spacing:.06em}
+.pm-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pm-seg{display:flex;padding:4px;border-radius:999px;background:#17181E;border:1px solid rgba(223,229,235,.1)}
+.pm-seg button{min-height:36px;padding:0 16px;border:0;border-radius:999px;background:none;font:600 12px/1 system-ui,sans-serif;color:#8A919B;cursor:pointer;transition:background .2s,color .2s}
+.pm-seg button.on{background:#DFE5EB;color:#0B0C10}
+.pm-btn{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(223,229,235,.1);font:600 12px/1 system-ui,sans-serif;display:inline-flex;align-items:center;gap:8px;background:#17181E;color:#DFE5EB!important;text-decoration:none;cursor:pointer}
+.pm-btn:hover{border-color:rgba(223,229,235,.4)}
+.pm-stage{flex:1;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);place-items:center;min-height:0}
+.pm-frame{width:100%;height:100%;border-radius:16px;overflow:hidden;background:#fff;transition:width .45s cubic-bezier(.2,.8,.2,1),height .45s,border-radius .45s;box-shadow:0 40px 100px -30px rgba(0,0,0,.9)}
+.pm-frame.mob{width:390px;max-width:100%;height:min(844px,100%);border-radius:36px;border:8px solid #22242C}
+.pm-frame iframe{width:100%;height:100%;border:0;display:block}
+html.pm-lock,html.pm-lock body{overflow:hidden}
+html.in-frame .pq,html.in-frame .pq-open,html.in-frame .pm{display:none!important}
+@media(max-width:900px){.pq,.pq-open{display:none!important}}
+</style>
+<div class="pq" id="pq"><button class="pq-x" aria-label="Скрыть" onclick="document.getElementById('pq').classList.add('off')">×</button>
+<b>📱 Смотреть на телефоне</b>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" class="pq-code"><path fill="#fff" d="M0 0h33v33h-33z"/><path class="qrline" stroke="#111" d="M2 2.5h7m1 0h3m1 0h2m2 0h1m1 0h3m1 0h7m-29 1h1m5 0h1m1 0h1m3 0h3m1 0h1m5 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m2 0h2m1 0h3m1 0h1m2 0h2m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h3m2 0h3m1 0h2m1 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m4 0h1m3 0h2m2 0h1m2 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m3 0h5m2 0h3m2 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-21 1h2m4 0h1m1 0h2m2 0h1m-21 1h1m1 0h2m1 0h3m1 0h1m2 0h1m1 0h5m3 0h1m2 0h1m1 0h2m-26 1h3m1 0h1m2 0h4m3 0h8m3 0h1m-27 1h1m3 0h2m2 0h1m1 0h2m2 0h2m2 0h3m1 0h1m1 0h2m-28 1h2m3 0h1m3 0h1m1 0h1m1 0h2m1 0h1m1 0h3m1 0h3m3 0h1m-28 1h4m1 0h1m3 0h2m1 0h3m1 0h1m2 0h1m4 0h2m-27 1h2m1 0h1m4 0h5m1 0h3m2 0h1m2 0h1m3 0h3m-29 1h1m2 0h1m2 0h1m2 0h3m4 0h6m2 0h1m1 0h3m-28 1h2m4 0h2m2 0h1m9 0h1m2 0h1m2 0h1m-26 1h3m1 0h1m1 0h1m1 0h2m1 0h1m2 0h1m2 0h2m3 0h2m1 0h1m-24 1h1m2 0h2m2 0h1m1 0h1m1 0h1m1 0h1m2 0h2m1 0h1m1 0h3m-28 1h1m1 0h2m2 0h7m1 0h4m2 0h4m2 0h1m-24 1h3m1 0h2m7 0h4m1 0h1m1 0h1m2 0h1m-26 1h3m2 0h1m1 0h1m1 0h3m4 0h1m1 0h8m-19 1h3m2 0h1m2 0h1m3 0h1m3 0h5m-29 1h7m1 0h1m1 0h1m1 0h2m2 0h2m1 0h2m1 0h1m1 0h2m1 0h1m-28 1h1m5 0h1m1 0h1m3 0h3m1 0h1m3 0h1m3 0h2m-26 1h1m1 0h3m1 0h1m8 0h1m1 0h2m1 0h5m1 0h3m-29 1h1m1 0h3m1 0h1m1 0h2m1 0h1m2 0h5m4 0h3m2 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h3m1 0h1m2 0h2m1 0h2m1 0h1m2 0h1m1 0h1m-29 1h1m5 0h1m2 0h1m2 0h5m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m-28 1h7m1 0h8m4 0h1m2 0h1m1 0h1m1 0h1"/></svg>
+
+
+<p>Наведите камеру телефона на код — сайт откроется так, как его увидят ваши клиенты</p>
+<button class="pq-go" type="button" onclick="pmOpen()">Показать вид с телефона</button></div>
+<div class="pm" id="pm" role="dialog" aria-modal="true" aria-label="Просмотр сайта">
+  <div class="pm-bar">
+    <h4 id="pmT">Сайт<small>scroll94.github.io/06-aura-aktobe/</small></h4>
+    <div class="pm-tools">
+      <div class="pm-seg" role="group" aria-label="Устройство"><button type="button" data-dev="pc">Компьютер</button><button type="button" data-dev="mob" class="on">Телефон</button></div>
+      <a class="pm-btn" href="https://scroll94.github.io/06-aura-aktobe/" target="_blank" rel="noopener">В новой вкладке ↗</a>
+      <button type="button" class="pm-btn" id="pmX" aria-label="Закрыть">Закрыть ✕</button>
+    </div>
+  </div>
+  <div class="pm-stage"><div class="pm-frame mob" id="pmF"><iframe id="pmI" title="Просмотр сайта"></iframe></div></div>
+</div>
+<script>(function(){
+if(window.self!==window.top){document.documentElement.classList.add('in-frame');return}
+var pm=document.getElementById('pm'),f=document.getElementById('pmF'),fr=document.getElementById('pmI');
+document.getElementById('pmT').firstChild.textContent=document.title.split(' · ')[0];
+function dev(d){f.classList.toggle('mob',d==='mob');pm.querySelectorAll('.pm-seg button').forEach(function(b){b.classList.toggle('on',b.dataset.dev===d)})}
+window.pmOpen=function(){fr.src='https://scroll94.github.io/06-aura-aktobe/';dev('mob');pm.classList.add('open');document.documentElement.classList.add('pm-lock');document.getElementById('pmX').focus()};
+function close(){pm.classList.remove('open');document.documentElement.classList.remove('pm-lock');fr.src='about:blank'}
+pm.querySelectorAll('.pm-seg button').forEach(function(b){b.onclick=function(){dev(b.dataset.dev)}});
+document.getElementById('pmX').onclick=close;
+addEventListener('keydown',function(e){if(e.key==='Escape'&&pm.classList.contains('open'))close()});
+var d=document.querySelector('.demo');if(d){var a=document.createElement('a');a.className='pq-open';a.href='#';a.textContent='📱 Смотреть с телефона';a.onclick=function(e){e.preventDefault();pmOpen()};d.appendChild(a)}
+})();</script>
+<!--/phone-qr-->
+</body>
+</html>
